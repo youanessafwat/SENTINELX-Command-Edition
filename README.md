@@ -32,4 +32,3 @@ Use SENTINEL-X only for lawful, authorized research. Respect Telegram's terms of
 
 ---
 
-**SENTINEL-X — Operation NIGHTWATCH**
